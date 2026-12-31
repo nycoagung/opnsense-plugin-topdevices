@@ -4,6 +4,9 @@ OPNsense dashboard widgets: top local devices by traffic, from the built-in
 NetFlow/Insight aggregator, and since 0.5.0 the devices connected now (see
 *Connected devices*). No extra collector required.
 
+Screenshots, a tour and common questions:
+[Top Devices for OPNsense](https://windows-hq.com/opnsense-topdevices/) on Windows-HQ.
+
 ## Features
 
 - **Live** — each device's current download and upload, updated every second,
